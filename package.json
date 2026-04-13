@@ -1,0 +1,18 @@
+{
+  "name": "virtual-google-meet-bot",
+  "version": "1.0.0",
+  "description": "Virtual bot that joins Google Meet meetings and records them",
+  "main": "index.js",
+  "scripts": {
+    "setup-profile": "node setup-profile.js",
+    "start": "node index.js",
+    "multi": "node multi.js",
+    "setup-env": "bash setup-environment.sh"
+  },
+  "keywords": ["google-meet", "bot", "recording", "playwright"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
